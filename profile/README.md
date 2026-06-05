@@ -25,17 +25,14 @@ Our work is organised across four verticals:
 ```mermaid
 flowchart TD
     MG[Machani Group]
- 
     MG --> SSS[SSS Springs]
     MG --> RE[Real Estate]
     MG --> VS[Venture Studios]
     MG --> HOSP[Hospitality]
- 
     SSS --> SSSD[SSS Defence]
- 
     RE --> SVASA[Svasa Homes]
-    SVASA --> REG[Regalium by Svasa]
- 
+    SVASA --> SVASAMAG[Svasa Lifestyle Magazine]
+    RE --> REG[Regalium by Svasa]
     VS --> IND[Indivillage Tech Solutions]
     IND --> INDF[Indivillage Foundation]
     VS --> INK[Inkers.ai]
@@ -44,7 +41,6 @@ flowchart TD
     VS --> NDEF[Next Defence]
     VS --> XAR[Xarpie Labs]
     XAR --> SHS[Super Huge Studios]
- 
     HOSP --> TAM[Tamarind Tree]
     HOSP --> AZARA[Azara Beach House]
 ```
