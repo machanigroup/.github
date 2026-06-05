@@ -36,7 +36,8 @@ flowchart TD
     SSS --> SSSD[SSS Defence]
 
     RE --> SVASA[Svasa Homes]
-    SVASA --> REG[Regalium by Svasa]
+    RE --> REG[Regalium by Svasa]
+    SVASA --> SLM[Svasa Life Magazine]
 
     VS --> IND[Indivillage Tech Solutions]
     IND --> INDF[Indivillage Foundation]
