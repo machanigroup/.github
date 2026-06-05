@@ -1,5 +1,5 @@
 <p align="center">
-<img width="1055" height="470" alt="Machani-logo" src="https://github.com/user-attachments/assets/ad64825c-b046-4ec0-8ef2-e9b5f00b73a5" />
+<img width="500" height="223" alt="Machani-logo" src="../assets/machanigroup_logo.png" />
 </p>
 
 <p align="center">
